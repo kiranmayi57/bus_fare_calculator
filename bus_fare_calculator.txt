@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int distance;
+    float fare;
+
+    printf("Enter distance in km: ");
+    scanf("%d", &distance);
+
+    fare = distance * 2.5;
+
+    printf("Total Fare = Rs. %.2f\n", fare);
+
+    return 0;
+}
